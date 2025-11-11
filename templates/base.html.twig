@@ -14,16 +14,6 @@
     <body>
         {% block body %}
             <h1>Welcome to the Dashboard!</h1>
-
-            {% if is_granted('ROLE_ADMIN') %}
-                <p>You are logged in as Admin. You have full access</p>
-            {% elseif is_granted('ROLE_USER') %}
-                <p>You are logged in as Regular User. Limited access granted</p>
-            {% endif %}
-
-            <p>Enjoy your stay on the dashboard.</p>
-
-            <a href="{{ path('app_logout') }}">Logout</a>
         {% endblock %}
     </body>
 </html>
